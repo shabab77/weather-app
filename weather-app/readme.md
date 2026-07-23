@@ -7,13 +7,9 @@ A responsive weather application built using HTML, CSS and JavaScript.
 - Temperature
 - Humidity
 - Wind Speed
-- Responsive Design
 
 ## Technologies
 - HTML5
 - CSS3
 - JavaScript
 - OpenWeather API
-
-## Author
-Mohammad Shabab
